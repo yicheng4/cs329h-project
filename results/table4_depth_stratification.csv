@@ -1,0 +1,9 @@
+Benchmark,Depth_Half,Mean_History,Coreset_vs_Rand_pp,Coreset_p,Qproj_vs_Rand_pp,Qproj_p,Semantic_vs_Rand_pp,Semantic_p
+PRISM Turn-0,Shallow (<= median),7.3,-0.52,0.3038,-0.41,0.4221,0.66,0.1602
+PRISM Turn-0,Deep (> median),12.4,0.16,0.8117,0.18,0.7908,-0.63,0.3363
+PRISM Multi-Turn,Shallow (<= median),12.7,0.79,0.0858,-0.16,0.7367,0.57,0.266
+PRISM Multi-Turn,Deep (> median),25.1,0.12,0.8585,0.21,0.7217,-0.34,0.5812
+Community Alignment,Shallow (<= median),15.4,0.19,0.796,-0.87,0.2253,-0.42,0.5598
+Community Alignment,Deep (> median),28.4,1.69,0.0307,0.94,0.2214,-0.60,0.484
+PersonalLLM,Shallow (<= median),68.5,0.43,0.6086,3.88,0.0001,4.23,0.0001
+PersonalLLM,Deep (> median),78.5,0.13,0.8807,4.13,0.0001,3.18,0.0001

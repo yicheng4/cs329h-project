@@ -1,0 +1,52 @@
+MIT License
+
+Copyright (c) 2026 Xiangyu Dong, Yicheng Zhang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===============================================================================
+Third-Party Attributions
+===============================================================================
+
+This repository contains original code licensed under the MIT License above.
+Experiments reported in the Final Manuscript use the following third-party
+open-weights models and public research datasets under their respective
+licenses:
+
+Open-Weights Models (Apache License 2.0):
+  - Qwen/Qwen3-Embedding-0.6B (Qwen Team)
+    https://huggingface.co/Qwen/Qwen3-Embedding-0.6B
+    License: Apache-2.0
+  - Qwen/Qwen2.5-7B-Instruct (Qwen Team)
+    https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+    License: Apache-2.0
+  - opencompass/CompassJudger-1-32B-Instruct (OpenCompass)
+    https://huggingface.co/opencompass/CompassJudger-1-32B-Instruct
+    License: Apache-2.0
+
+Public Research Datasets:
+  - PRISM Alignment Dataset (HannahRoseKirk/prism-alignment)
+    https://huggingface.co/datasets/HannahRoseKirk/prism-alignment
+    License: Human text CC-BY-4.0; model outputs CC-BY-NC-4.0
+  - Community Alignment Dataset (facebook/community-alignment-dataset)
+    https://huggingface.co/datasets/facebook/community-alignment-dataset
+    License: CC-BY-4.0
+  - PersonalLLM (namkoong-lab/PersonalLLM)
+    https://huggingface.co/datasets/namkoong-lab/PersonalLLM
+    License: CC-BY-4.0

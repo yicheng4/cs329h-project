@@ -1,0 +1,5 @@
+Benchmark,Label_Source,Eval_Users,Eval_Pairs,Mean_History,Effective_Rank_gt0.10,Style9_Energy_Pct,Pers_to_Pop_Ratio
+PRISM Turn-0,Real human (opening turn),396,3884,10.0,1,87.1,0.23
+PRISM Multi-Turn,Real human (all turns),410,8722,18.0,2,50.2,0.27
+Community Alignment,Real human (4-way slate),200,3580,21.2,4,69.5,0.44
+PersonalLLM,Synthetic 10-RM mix,200,4000,73.5,8,47.2,6.15

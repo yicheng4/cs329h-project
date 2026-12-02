@@ -1,0 +1,10 @@
+-r requirements.txt
+# Pure-JAX TPU/GPU runner dependencies for jax_llm.py and notebooks/02_end_to_end_jax_pipeline.ipynb
+# Zero PyTorch or Hugging Face transformers runtime dependency.
+# On Cloud TPU v6e/v5e: pip install "jax[tpu]" -f https://storage.googleapis.com/jax-releases/libtpu_releases.html
+# On NVIDIA GPU (CUDA 12): pip install "jax[cuda12]"
+jax>=0.4.30
+ml_dtypes>=0.4.0
+tokenizers>=0.20.0
+jinja2>=3.1.0
+huggingface_hub>=0.25.0

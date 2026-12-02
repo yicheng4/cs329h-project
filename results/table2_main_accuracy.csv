@@ -1,0 +1,14 @@
+Role,Method,PRISM_Turn0_Pct,PRISM_MT_Pct,CommAlign_Pct,PersonalLLM_Pct
+Role 1: Standalone CPU BT (0 calls),Population BT (r=0),66.83,61.40,64.73,57.13
+Role 1: Standalone CPU BT (0 calls),Personalized BT (Full z_u),67.62,61.80,66.00,75.75
+Role 2: Frozen 32B Judge Alone,Zero-shot 32B (K=0),67.85,62.34,66.16,53.78
+Role 2: Frozen 32B Judge Alone,Wrong-user control (H2a),67.28,61.27,64.98,52.45
+Role 2: Frozen 32B Judge Alone,Fair random 4-shot (1x multi-seed),68.26,61.51,66.76,56.23
+Role 2: Frozen 32B Judge Alone,Cosine retrieval (semantic),68.36,61.75,66.45,59.93
+Role 2: Frozen 32B Judge Alone,D-optimal (fisher),68.46,,67.38,58.78
+Role 2: Frozen 32B Judge Alone,Bayesian coreset (coreset),68.21,62.34,67.33,56.50
+Role 2: Frozen 32B Judge Alone,Query-projected KL (qproj),68.29,61.73,66.71,60.23
+Role 3: Calibrated Fusion & Routing,2-param: BT + Zero-shot 32B,69.45,64.21,68.72,75.58
+Role 3: Calibrated Fusion & Routing,2-param: BT + 4-shot 32B,69.98,64.19,68.40,75.90
+Role 3: Calibrated Fusion & Routing,4-param: BT + Zero-shot 32B,69.30,64.30,69.23,75.63
+Role 3: Calibrated Fusion & Routing,Half-call router (~50% 32B calls),69.80,63.46,69.23,75.88

@@ -1,0 +1,8 @@
+Arm,Standalone_Acc_Pct,Logit_NLL,Pos_Flip_Pct,Judge_P_Longer_Pct,Taste_Corr_r,Mean_Tokens,Fused_BT_Acc_Pct,ThreeWay_Fused_Acc_Pct
+Zero-shot 32B (K=0),67.85,0.832,24.3,64.8,-0.0,283,69.45,69.45
+Raw 4-shot coreset,68.21,0.676,40.8,59.2,0.097,1220,69.98,70.19
+Unconstrained 7B profile (K=4),62.44,1.08,20.1,54.9,0.16,387,69.06,69.61
+Step 1: Count-grounded distiller,65.39,1.079,18.8,62.4,0.394,394,69.19,70.36
+Step 2: Grounded + quality header,66.72,0.982,22.6,64.5,0.334,412,69.97,70.4
+Grounded random (fair 1x),67.11,0.994,21.3,66.0,0.244,412,69.3,69.91
+Grounded wrong-user (H2a),64.1,1.061,24.9,63.3,0.035,412,,
