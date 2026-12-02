@@ -1,6 +1,6 @@
 # Which Comparisons Should a Frozen Judge See? Posterior-Matched Selection vs. Low-Rank BT
 
-**Authors:** Xiangyu Dong (`xdong73@stanford.edu`), Yicheng Zhang (`yichengz@stanford.edu`)
+**Authors:** Xiangyu Dong (`xdong73@stanford.edu`), Yicheng Zhang (`yicheng4@stanford.edu`)
 **Course:** Stanford CS329H: Machine Learning from Human Preferences (Fall 2026)
 **Repository:** `https://github.com/yicheng4/cs329h-project`
 
